@@ -1,25 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import { CVProvider } from './context/CVContext';
+import LandingPage from './components/landing/Hero';
+import CreatePage from './components/form/FormContainer';
 
-function App() {
+export default function App() {
+  const [page, setPage] = useState('landing');
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <CVProvider>
+      {page === 'landing' ? (
+        <LandingPage onStart={() => setPage('create')} />
+      ) : (
+        <CreatePage onBack={() => setPage('landing')} />
+      )}
+    </CVProvider>
   );
 }
-
-export default App;

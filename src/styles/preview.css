@@ -1,0 +1,180 @@
+.cv-preview-wrapper {
+  width: 794px;
+  min-height: 1123px;
+  background: white;
+  padding: 60px 75px 60px 75px;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 10pt;
+  color: #1a1a1a;
+  line-height: 1.5;
+  box-shadow: 0 4px 40px rgba(0,0,0,0.12);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Header */
+.cv-name {
+  font-family: 'Sora', Arial, sans-serif;
+  font-size: 22pt;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.cv-title {
+  font-size: 11pt;
+  color: #2563eb;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.cv-contact {
+  font-size: 9pt;
+  color: #4b5563;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-bottom: 4px;
+}
+
+.cv-divider {
+  border: none;
+  border-top: 1.5px solid #1a1a1a;
+  margin: 12px 0 16px;
+}
+
+/* Sections */
+.cv-section { margin-bottom: 16px; }
+
+.cv-section-title {
+  font-family: 'Sora', Arial, sans-serif;
+  font-size: 9pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #2563eb;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Entry */
+.cv-entry { margin-bottom: 10px; }
+
+.cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cv-entry-main { font-weight: 600; font-size: 10pt; }
+.cv-entry-date { font-size: 8.5pt; color: #6b7280; }
+.cv-entry-sub { font-size: 9pt; color: #4b5563; margin-top: 1px; }
+.cv-entry-desc {
+  font-size: 9pt;
+  color: #374151;
+  margin-top: 5px;
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+/* Skills */
+.cv-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cv-skill-badge {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #dbeafe;
+  border-radius: 4px;
+  padding: 2px 9px;
+  font-size: 8.5pt;
+}
+
+/* Languages */
+.cv-lang-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9.5pt;
+  padding: 2px 0;
+}
+.cv-lang-level { color: #6b7280; font-size: 8.5pt; }
+
+.cv-empty {
+  color: #d1d5db;
+  font-style: italic;
+  font-size: 9pt;
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* منع تقطيع العناصر بين الصفحات */
+.cv-entry,
+.cv-section,
+.cv-lang-row,
+.cv-skill-badge {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.cv-section-title {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.cv-entry-header {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+@media print {
+  .cv-preview-wrapper {
+    padding: 60px 75px 60px 75px;
+  }
+}
+
+/* padding فوق في كل صفحة جديدة */
+.cv-section {
+  padding-top: 0;
+}
+
+/* هذا هو الحل الصحيح — نضيفوا div فاصل بين الصفحات */
+.page-break-padding {
+  display: block;
+  height: 60px;
+}
+@media (max-width: 768px) {
+  .cv-preview-wrapper {
+    width: 100%;
+    min-height: unset;
+    padding: 24px 20px;
+    box-shadow: none;
+    border-radius: 0;
+    font-size: 9pt;
+  }
+
+  .cv-name {
+    font-size: 16pt;
+  }
+
+  .cv-title {
+    font-size: 9pt;
+  }
+
+  .cv-contact {
+    font-size: 8pt;
+    gap: 3px 10px;
+  }
+
+  .cv-entry-header {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .cv-entry-date {
+    font-size: 8pt;
+  }
+}
