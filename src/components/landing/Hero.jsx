@@ -1,5 +1,6 @@
 import React from 'react';
 import Footer from './Footer';
+import Features from './Features';
 import '../../styles/landing.css';
 
 export default function Hero({ onStart }) {
@@ -24,6 +25,7 @@ export default function Hero({ onStart }) {
         </button>
         <p className="hero-note">Aucune inscription requise - Téléchargement PDF gratuit</p>
       </section>
+      <Features/>
       <Footer />
     </div>
   );
