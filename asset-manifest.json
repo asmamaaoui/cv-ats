@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/cv-ats/static/css/main.17b73515.css",
-    "main.js": "/cv-ats/static/js/main.414df7cf.js",
+    "main.css": "/cv-ats/static/css/main.de528be4.css",
+    "main.js": "/cv-ats/static/js/main.0f0d01b2.js",
     "static/media/ats.png": "/cv-ats/static/media/ats.a842273b2bb3e0730b65.png",
     "static/media/nonats.png": "/cv-ats/static/media/nonats.e3eecdd453e6ac14db25.png",
     "index.html": "/cv-ats/index.html"
   },
   "entrypoints": [
-    "static/css/main.17b73515.css",
-    "static/js/main.414df7cf.js"
+    "static/css/main.de528be4.css",
+    "static/js/main.0f0d01b2.js"
   ]
 }
