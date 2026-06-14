@@ -11,8 +11,10 @@ import Certifications from './Certifications';
 import CVPreview from '../preview/CVPreview';
 import '../../styles/form.css';
 
+
 export default function FormContainer({ onBack }) {
-  const { cv } = useCV();
+  const { cv, saving, saved } = useCV();
+
   const previewRef = useRef();
 
   const handleDownload = () => {
@@ -61,7 +63,11 @@ export default function FormContainer({ onBack }) {
     <div className="create-page">
       <header className="create-header">
         <button className="back-btn" onClick={onBack}>← Retour</button>
-        <span className="header-title">Générateur de CV ATS</span>
+        <div className="header-center">
+          <span className="header-title">Générateur de CV ATS</span>
+          {saving && <span className="save-indicator saving">⏳ Enregistrement...</span>}
+          {saved  && <span className="save-indicator saved">✅ Sauvegardé</span>}
+        </div>
         <button className="download-btn" onClick={handleDownload}>
           ↓ Télécharger PDF
         </button>

@@ -1,5 +1,4 @@
 import React from 'react';
-import ATSComparison from '../landing/ATSComparison'
 
 const items = [
   { icon: '✓', name: 'Compatible ATS', desc: 'Format texte pur, lisible par tous les systèmes.' },
@@ -21,7 +20,6 @@ export default function Features() {
           </div>
         ))}
       </div>
-      <ATSComparison/>
     </section>
   );
 }
